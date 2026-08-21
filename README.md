@@ -64,6 +64,15 @@ public/images/              占位图（安缦风 SVG，命名即语义）
 
 占位图在 `/public/images/`，**用同名真实摄影文件（JPG/WebP）替换即可**。如需开启 next/image 优化，去掉 `components/Picture.tsx` 中的 `unoptimized`。
 
+## 部署（GitHub Pages）
+
+已上线：**https://luopengyirobin-code.github.io/weiyinxiang-hotel/**
+
+- 静态导出配置见 `next.config.ts`（`output: export` + `basePath` + `trailingSlash`）。
+- 部署常量在 `lib/site-config.ts`（`BASE_PATH` / `SITE_URL`）。
+- 推送 `main` 分支即由 `.github/workflows/deploy.yml` 自动构建部署到 Pages。
+- 完整可复用流程见 Claude skill：`deploy-github-pages`。
+
 ## SEO / GEO
 
 - 每个页面有本地化 `title/description` 与 `hreflang`（zh-CN / en）。
@@ -71,7 +80,7 @@ public/images/              占位图（安缦风 SVG，命名即语义）
 - 联系页注入 **FAQPage** JSON-LD（对应页内 FAQ 手风琴）。
 - 提供 `robots.txt` 与 `sitemap.xml`。
 
-上线前把 `lib/seo.ts` 的 `SITE_URL` 替换为真实域名。
+换域名时改 `lib/site-config.ts` 的 `BASE_PATH` 与 `SITE_URL` 即可。
 
 ## AI 原生特性
 
