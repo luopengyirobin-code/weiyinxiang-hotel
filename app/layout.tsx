@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
-import { SITE_URL } from '@/lib/site-config'
+import { BASE_PATH, SITE_URL } from '@/lib/site-config'
 
 /** 全局元数据（页面级会覆盖 title/description） */
 export const metadata: Metadata = {
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     siteName: '义乌蔚印象设计师酒店',
-    images: ['/images/hero-main.svg'],
+    images: [`${BASE_PATH}/images/hero-main.svg`],
   },
 }
 
