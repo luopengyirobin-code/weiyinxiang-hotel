@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#232A33"/>
+      <stop offset="1" stop-color="#14161B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#E9B96A" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#E9B96A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#room)"/>
+  <!-- 窗与月色 -->
+  <rect x="1120" y="140" width="380" height="520" fill="#10131A"/>
+  <rect x="1120" y="140" width="380" height="520" fill="none" stroke="#4A5560" stroke-width="8"/>
+  <circle cx="1360" cy="300" r="46" fill="#E6E2D6" opacity="0.9"/>
+  <circle cx="1378" cy="288" r="46" fill="#10131A"/>
+  <g fill="#D9DCE2" opacity="0.6">
+    <circle cx="1180" cy="220" r="3"/>
+    <circle cx="1460" cy="420" r="3"/>
+    <circle cx="1240" cy="560" r="3"/>
+  </g>
+  <!-- 床体（暗部剪影） -->
+  <rect x="220" y="620" width="820" height="240" rx="30" fill="#0E1116" opacity="0.85"/>
+  <rect x="250" y="566" width="760" height="80" rx="22" fill="#333A44" opacity="0.9"/>
+  <!-- 香薰台灯 -->
+  <rect x="900" y="640" width="16" height="130" fill="#3A4149" opacity="0.9"/>
+  <ellipse cx="908" cy="640" rx="34" ry="14" fill="#B98A4A" opacity="0.95"/>
+  <circle cx="908" cy="640" r="240" fill="url(#glow)"/>
+  <!-- 地面反光 -->
+  <rect x="0" y="860" width="1600" height="140" fill="#0A0C10" opacity="0.6"/>
+</svg>

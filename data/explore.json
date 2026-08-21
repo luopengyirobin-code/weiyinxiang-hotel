@@ -1,0 +1,124 @@
+{
+  "intro": {
+    "zh": {
+      "eyebrow": "EXPLORE YIWU · 城市探索",
+      "title": "义乌，不止于市场",
+      "text": "城市微度假的完整拼图，还需要一段走在街头的下午。我们为住客准备了义乌的安静打开方式。"
+    },
+    "en": {
+      "eyebrow": "EXPLORE YIWU",
+      "title": "Yiwu, beyond the market",
+      "text": "A complete city micro-escape needs an afternoon on the streets. We have prepared the quieter ways to open up Yiwu for our guests."
+    }
+  },
+  "places": [
+    {
+      "id": "trade-city",
+      "image": "/images/explore/market.svg",
+      "zh": {
+        "num": "01",
+        "name": "义乌国际商贸城",
+        "text": "世界小商品之都的心脏。七万多家商铺在此交换，一次真正的「扫货」也在交换一种城市的心跳。距酒店十分钟车程。"
+      },
+      "en": {
+        "num": "01",
+        "name": "Yiwu International Trade City",
+        "text": "The heart of the world's capital of small commodities. Over seventy thousand shops trade here — a real hunt, and a city's pulse. Ten minutes from the hotel."
+      }
+    },
+    {
+      "id": "fotang-town",
+      "image": "/images/explore/fotang.svg",
+      "zh": {
+        "num": "02",
+        "name": "佛堂古镇",
+        "text": "一座仍活在日常里的千年古镇。青石板巷、老戏台与沿江的老宅，值得用一个下午慢慢走完。"
+      },
+      "en": {
+        "num": "02",
+        "name": "Fotang Ancient Town",
+        "text": "An ancient town still living its daily life. Blue-stone lanes, an old opera stage and riverside houses — worth a slow afternoon."
+      }
+    },
+    {
+      "id": "yiwu-river",
+      "image": "/images/explore/river.svg",
+      "zh": {
+        "num": "03",
+        "name": "义乌江畔",
+        "text": "黄昏时分的义乌江，是这座城市最接近自己的时刻。沿江慢跑或散步，看灯火从对岸次第亮起。"
+      },
+      "en": {
+        "num": "03",
+        "name": "Yiwu Riverside",
+        "text": "At dusk the Yiwu River is when this city comes closest to itself. Jog or stroll along the bank as lights come on across the water."
+      }
+    },
+    {
+      "id": "jiming-hill",
+      "image": "/images/explore/hill.svg",
+      "zh": {
+        "num": "04",
+        "name": "鸡鸣山公园",
+        "text": "晨起爬山二十分钟，把整座义乌尽收眼底。山不高，够把一天的开头调慢。"
+      },
+      "en": {
+        "num": "04",
+        "name": "Jiming Hill Park",
+        "text": "A twenty-minute morning climb puts all of Yiwu at your feet. The hill is gentle, enough to slow the start of a day."
+      }
+    }
+  ],
+  "itineraries": {
+    "zh": {
+      "eyebrow": "WEEKEND · 微度假行程",
+      "title": "一次 48 小时的城市微度假",
+      "days": [
+        {
+          "title": "第一天 · 抵达与安顿",
+          "steps": [
+            "14:00 入住，管家已备好房间与茶点",
+            "16:00 大堂书吧，读一本不着急读完的书",
+            "18:30 黄昏义乌江畔散步",
+            "20:00 静夜好眠"
+          ]
+        },
+        {
+          "title": "第二天 · 城市的另一面",
+          "steps": [
+            "07:00 晨光早餐",
+            "09:00 佛堂古镇半日漫步",
+            "14:00 午后茶歇",
+            "16:30 国际商贸城快闪一逛",
+            "19:00 离店前，再喝一杯温茶"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "eyebrow": "WEEKEND ITINERARY",
+      "title": "A 48-hour city micro-escape",
+      "days": [
+        {
+          "title": "Day One · Arrive & Settle",
+          "steps": [
+            "14:00 Check-in, room and tea ready",
+            "16:00 The lobby reading room, a book that can wait",
+            "18:30 A dusk stroll along the Yiwu River",
+            "20:00 A deep night's sleep"
+          ]
+        },
+        {
+          "title": "Day Two · The Other Side of the City",
+          "steps": [
+            "07:00 Morning breakfast",
+            "09:00 A half-day wander through Fotang Ancient Town",
+            "14:00 Afternoon tea",
+            "16:30 A quick pass through the Trade City",
+            "19:00 One last cup of tea before you leave"
+          ]
+        }
+      ]
+    }
+  }
+}

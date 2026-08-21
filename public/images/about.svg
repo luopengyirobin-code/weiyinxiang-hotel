@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EDE7DB"/>
+      <stop offset="1" stop-color="#DDD3C0"/>
+    </linearGradient>
+    <linearGradient id="windowLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7F1E3"/>
+      <stop offset="1" stop-color="#D6CBB4"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2B2418" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2B2418" stop-opacity="0.16"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#wall)"/>
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#shade)"/>
+  <!-- 大面积开窗 -->
+  <rect x="380" y="140" width="840" height="620" fill="url(#windowLight)"/>
+  <rect x="380" y="140" width="840" height="620" fill="none" stroke="#B7AA90" stroke-width="10"/>
+  <line x1="800" y1="140" x2="800" y2="760" stroke="#C6BA9F" stroke-width="8"/>
+  <line x1="380" y1="450" x2="1220" y2="450" stroke="#C6BA9F" stroke-width="8"/>
+  <!-- 窗外远景 -->
+  <path d="M380 620 Q 640 520 1220 600 L 1220 760 L 380 760 Z" fill="#B4A689" opacity="0.55"/>
+  <path d="M380 680 Q 760 600 1220 665 L 1220 760 L 380 760 Z" fill="#8F8267" opacity="0.55"/>
+  <!-- 地面反光 -->
+  <rect x="0" y="760" width="1600" height="240" fill="#C4B79E" opacity="0.6"/>
+  <rect x="0" y="760" width="1600" height="240" fill="#2B2418" opacity="0.05"/>
+  <!-- 台面静物剪影 -->
+  <ellipse cx="560" cy="860" rx="180" ry="26" fill="#A09377" opacity="0.5"/>
+  <path d="M540 860 C 530 800 570 780 560 740 C 545 785 555 815 542 860 Z" fill="#7E7259" opacity="0.55"/>
+</svg>

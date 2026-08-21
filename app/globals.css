@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   蔚印象 · 设计系统
+   城市微度假设计师酒店 —— 克制、安静、有呼吸感
+   ------------------------------------------------------------------ */
+
+@theme {
+  /* 色彩 —— 温润大地色系，非奢华堆砌 */
+  --color-ink: #211e1a;          /* 主文字：暖黑 */
+  --color-ink-soft: #3a362f;     /* 次级文字 */
+  --color-stone: #8c867b;        /* 说明文字 */
+  --color-stone-soft: #b4aea2;   /* 弱化文字/图标 */
+  --color-paper: #f5f2ec;        /* 页面底色：暖米白 */
+  --color-paper-warm: #ece7dc;   /* 浅区块底色 */
+  --color-sand: #e2dbcb;         /* 图像氛围色 */
+  --color-sage: #7b7d66;         /* 点睛色：橄榄绿 */
+  --color-sage-deep: #5d5f4e;
+  --color-timber: #a08c6e;       /* 木材色 */
+  --color-line: #d9d2c4;         /* 分隔线 */
+  --color-bone: #fbf9f4;         /* 深色底上的文字色 */
+
+  /* 字体 —— 中文衬线做标题，无衬线做正文 */
+  --font-sans: "PingFang SC", "Microsoft YaHei", "Noto Sans SC",
+    -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font-display: "Songti SC", "STSong", "Noto Serif SC",
+    "Source Han Serif SC", Georgia, "Times New Roman", serif;
+  --font-serif: Georgia, "Times New Roman", "Songti SC", serif;
+
+  /* 阴影 —— 柔和，不突兀 */
+  --shadow-soft: 0 24px 70px -30px rgb(33 30 26 / 0.28);
+  --shadow-panel: 0 40px 90px -30px rgb(33 30 26 / 0.35);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    letter-spacing: 0.01em;
+  }
+  ::selection {
+    background: var(--color-sage);
+    color: var(--color-bone);
+  }
+  h1, h2, h3, h4, h5 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    letter-spacing: 0.02em;
+  }
+  :focus-visible {
+    outline: 1.5px solid var(--color-sage);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  /* 页面宽度容器 */
+  .container-lux {
+    width: 100%;
+    max-width: 80rem;
+    margin-inline: auto;
+    padding-inline: 1.5rem;
+  }
+  @media (min-width: 768px) {
+    .container-lux { padding-inline: 2.5rem; }
+  }
+  @media (min-width: 1280px) {
+    .container-lux { padding-inline: 3.5rem; }
+  }
+
+  /* 小型眉标：英文大写 + 字距 */
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: 0.7rem;
+    letter-spacing: 0.34em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+
+  /* 细分隔线 */
+  .hairline {
+    height: 1px;
+    background: currentColor;
+    opacity: 0.16;
+  }
+
+  /* 深色图片上的文字阴影（保证可读性） */
+  .text-shadow-soft {
+    text-shadow:
+      0 1px 2px rgb(0 0 0 / 0.22),
+      0 8px 34px rgb(0 0 0 / 0.38);
+  }
+
+  /* 悬停下划线动画 */
+  .link-line { position: relative; }
+  .link-line::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    height: 1px;
+    width: 100%;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.55s cubic-bezier(0.65, 0.05, 0.36, 1);
+  }
+  .link-line:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+}
+
+/* ------- 动画（克制、缓慢） ------- */
+@keyframes kenburns {
+  0%   { transform: scale(1) translate(0, 0); }
+  100% { transform: scale(1.08) translate(-1%, -1.6%); }
+}
+@keyframes breathe {
+  0%, 100% { opacity: 0.45; }
+  50%      { opacity: 0.9; }
+}
+@keyframes pulse-ring {
+  0%   { transform: scale(1); opacity: 0.45; }
+  100% { transform: scale(1.9); opacity: 0; }
+}
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(26px); }
+  to   { opacity: 1; transform: none; }
+}
+
+.animate-kenburns { animation: kenburns 28s ease-in-out infinite alternate; }
+.animate-breathe  { animation: breathe 5s ease-in-out infinite; }
+.animate-pulse-ring { animation: pulse-ring 2.8s cubic-bezier(0.2, 0.6, 0.4, 1) infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-kenburns,
+  .animate-breathe,
+  .animate-pulse-ring { animation: none; }
+}

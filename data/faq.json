@@ -1,0 +1,76 @@
+{
+  "eyebrow": "FAQ · 常见问题",
+  "title": "关于蔚印象",
+  "items": [
+    {
+      "q": {
+        "zh": "这是什么酒店？",
+        "en": "What kind of hotel is this?"
+      },
+      "a": {
+        "zh": "蔚印象是一家位于义乌市中心的城市微度假设计师酒店。它不做奢华堆砌，而以设计、自然与慢生活为核心，提供安静而有呼吸感的高品质住宿体验。",
+        "en": "Wei Yinxiang is a city micro-escape designer hotel in the heart of Yiwu. Rather than opulence, it is built on design, nature and slow living — a high-quality stay with room to breathe."
+      }
+    },
+    {
+      "q": {
+        "zh": "适合什么客群？",
+        "en": "Who is the hotel for?"
+      },
+      "a": {
+        "zh": "适合希望在出差之余获得片刻安宁的商务旅人、周末想要换一种节奏的本地住客，以及欣赏设计与生活美学的旅行者。",
+        "en": "For business travellers seeking a moment of calm beyond work, local residents who want a change of pace on weekends, and travellers who appreciate design and the art of living."
+      }
+    },
+    {
+      "q": {
+        "zh": "酒店有什么特色？",
+        "en": "What makes the hotel special?"
+      },
+      "a": {
+        "zh": "三大特色：一是空间美学——以光、木质与石材构筑的克制设计；二是城市微度假理念——不出城也能完成的身心逃离；三是AI原生体验——从智能客房到未来的AI酒店顾问，让科技安静地服务生活。",
+        "en": "Three things: spatial design — a restrained language of light, timber and stone; the micro-escape idea — a full reset without leaving the city; and an AI-native experience — from smart rooms to a future AI hotel concierge, technology quietly serving life."
+      }
+    },
+    {
+      "q": {
+        "zh": "酒店在哪里？如何抵达？",
+        "en": "Where is the hotel and how do I get there?"
+      },
+      "a": {
+        "zh": "酒店位于浙江省金华市义乌市稠州中路 128 号，地处城市中心，距离义乌站约 15 分钟车程，距离义乌机场约 20 分钟车程。",
+        "en": "Located at No.128 Chouzhou Middle Rd, Yiwu, Zhejiang — in the city centre, about 15 minutes from Yiwu Railway Station and 20 minutes from Yiwu Airport."
+      }
+    },
+    {
+      "q": {
+        "zh": "提供早餐吗？",
+        "en": "Is breakfast included?"
+      },
+      "a": {
+        "zh": "提供。晨光早餐从 6:00 至 10:30 随到随做，以本地时蔬与手工面点为主，包含在房费内。",
+        "en": "Yes. The morning breakfast is served from 6:00 to 10:30, cooked on arrival — local vegetables and hand-made pastries, included in your rate."
+      }
+    },
+    {
+      "q": {
+        "zh": "如何预订？",
+        "en": "How do I book?"
+      },
+      "a": {
+        "zh": "本官网为品牌展示站点，暂未开放在线预订。欢迎通过电话 +86 579 8520 0000 或邮箱 stay@weiyinxiang.cn 与我们联系，由专人协助安排。",
+        "en": "This website is a brand showcase and does not yet offer online booking. Please contact us at +86 579 8520 0000 or stay@weiyinxiang.cn, and our team will assist you."
+      }
+    },
+    {
+      "q": {
+        "zh": "这是一家 AI 酒店吗？",
+        "en": "Is this an AI hotel?"
+      },
+      "a": {
+        "zh": "蔚印象正在构建完整的 AI 原生体验，从智能客房控制到右下角的 AI 酒店顾问（当前为概念演示，即将接入多模态大模型）。我们希望展示 AI 如何安静而恰当地融入酒店服务。",
+        "en": "Wei Yinxiang is building a complete AI-native experience, from smart room controls to the AI hotel concierge in the corner (currently a concept demo, soon connected to a multimodal large model). We want to show how AI can quietly and appropriately join hotel service."
+      }
+    }
+  ]
+}

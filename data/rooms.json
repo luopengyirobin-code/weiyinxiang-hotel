@@ -1,0 +1,130 @@
+{
+  "intro": {
+    "zh": {
+      "eyebrow": "SPACE · 空间美学",
+      "title": "客房空间",
+      "text": "不以面积数字标榜，而以睡眠质量说话。每一间客房都以自然材质构建安静的睡眠空间，让旅人在城市中恢复能量。"
+    },
+    "en": {
+      "eyebrow": "SPACE · DESIGN",
+      "title": "Rooms",
+      "text": "We don't boast about square meters; we speak about the quality of sleep. Every room is built from natural materials to restore a traveller's energy within the city."
+    }
+  },
+  "rooms": [
+    {
+      "id": "hidden-retreat",
+      "image": "/images/rooms/hidden-retreat.svg",
+      "zh": {
+        "name": "隐庐 · 大床房",
+        "nameLatin": "HIDDEN RETREAT",
+        "tagline": "以自然材质构建安静的睡眠空间",
+        "description": "面向内庭的安静客房。棉麻织物、原木墙面与漫射天光相互安抚，让身体在入睡前先慢下来。",
+        "size": "约 38㎡",
+        "view": "内庭景观",
+        "bed": "1.8m 大床",
+        "notes": ["安静", "漫射天光", "棉麻织物"]
+      },
+      "en": {
+        "name": "Hidden Retreat · King",
+        "nameLatin": "HIDDEN RETREAT",
+        "tagline": "A quiet sleeping space built from natural materials",
+        "description": "A tranquil room facing the inner courtyard. Linen fabrics, raw timber walls and diffused daylight soothe each other — the body slows down before sleep arrives.",
+        "size": "≈ 38㎡",
+        "view": "Courtyard",
+        "bed": "1.8m King",
+        "notes": ["Quiet", "Diffused light", "Linen"]
+      }
+    },
+    {
+      "id": "courtyard-room",
+      "image": "/images/rooms/courtyard.svg",
+      "zh": {
+        "name": "听风 · 庭院景观房",
+        "nameLatin": "COURTYARD",
+        "tagline": "一院草木，一段不被催促的时光",
+        "description": "推开玻璃门即是一方小院。晨露、晚风与树影轮流做客，城市的距离在这里被拉得很远。",
+        "size": "约 45㎡",
+        "view": "私享小院",
+        "bed": "1.8m 大床",
+        "notes": ["私享庭院", "晨露", "树影"]
+      },
+      "en": {
+        "name": "Courtyard Room",
+        "nameLatin": "COURTYARD",
+        "tagline": "A patch of greenery, time that is never rushed",
+        "description": "Slide open the glass door and a small courtyard greets you. Morning dew, evening breeze and shifting shadows take turns — the city feels very far away.",
+        "size": "≈ 45㎡",
+        "view": "Private courtyard",
+        "bed": "1.8m King",
+        "notes": ["Private court", "Morning dew", "Shadows"]
+      }
+    },
+    {
+      "id": "light-timber-suite",
+      "image": "/images/rooms/light-timber.svg",
+      "zh": {
+        "name": "光语 · 套房",
+        "nameLatin": "LIGHT & TIMBER",
+        "tagline": "让光线成为房间唯一的装饰",
+        "description": "转角视野与大面积开窗，让一天的光从早到晚在房间里游走。石材浴缸、独立客厅与一隅阅读角，适合更长的停留。",
+        "size": "约 68㎡",
+        "view": "城市天际",
+        "bed": "2.0m 大床",
+        "notes": ["转角窗", "独立客厅", "石材浴缸"]
+      },
+      "en": {
+        "name": "Light & Timber Suite",
+        "nameLatin": "LIGHT & TIMBER",
+        "tagline": "Let light be the room's only ornament",
+        "description": "Corner views and wide glazing let daylight travel through the suite from morning to dusk. A stone bath, a private lounge and a reading nook invite a longer stay.",
+        "size": "≈ 68㎡",
+        "view": "City skyline",
+        "bed": "2.0m King",
+        "notes": ["Corner glazing", "Private lounge", "Stone bath"]
+      }
+    },
+    {
+      "id": "cloud-loft",
+      "image": "/images/rooms/loft.svg",
+      "zh": {
+        "name": "云居 · 复式",
+        "nameLatin": "CLOUD LOFT",
+        "tagline": "上层的视野，留给夜晚与黎明",
+        "description": "复式格局，下层是生活的客厅，上层是枕着云朵的睡眠舱。适合结伴旅行，也适合想换一种角度看城市的你。",
+        "size": "约 55㎡",
+        "view": "高区视野",
+        "bed": "1.8m 大床 + 沙发床",
+        "notes": ["复式", "高区视野", "双人组合"]
+      },
+      "en": {
+        "name": "Cloud Loft",
+        "nameLatin": "CLOUD LOFT",
+        "tagline": "An upper level kept for night and dawn",
+        "description": "A split-level retreat: living below, a sleeping pod above that rests on the clouds. For companions travelling together, or for those who wish to see the city from another angle.",
+        "size": "≈ 55㎡",
+        "view": "Upper city view",
+        "bed": "1.8m King + sofa bed",
+        "notes": ["Split-level", "Upper view", "For two"]
+      }
+    }
+  ],
+  "amenities": {
+    "zh": [
+      "全套棉麻与天丝床品",
+      "地暖与中央新风",
+      "天然精油洗护",
+      "高速无线网络",
+      "静音分体空调",
+      "日出智能窗帘"
+    ],
+    "en": [
+      "Linen & tencel bedding",
+      "Underfloor heating, central fresh air",
+      "Natural essential-oil amenities",
+      "High-speed Wi-Fi",
+      "Whisper-quiet climate control",
+      "Sunrise-synced smart curtains"
+    ]
+  }
+}

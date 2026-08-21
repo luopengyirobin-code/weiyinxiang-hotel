@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="loftwall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#CFC7B8"/>
+      <stop offset="1" stop-color="#B9AE97"/>
+    </linearGradient>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#23262E"/>
+      <stop offset="1" stop-color="#3C3F46"/>
+    </linearGradient>
+    <linearGradient id="down" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D9CFBB"/>
+      <stop offset="1" stop-color="#B7AA8F"/>
+    </linearGradient>
+  </defs>
+  <!-- 上层空间：夜色与窗 -->
+  <rect width="1600" height="520" fill="url(#night)"/>
+  <rect x="1040" y="80" width="460" height="380" fill="#16181E"/>
+  <rect x="1040" y="80" width="460" height="380" fill="none" stroke="#6B6E78" stroke-width="10"/>
+  <g fill="#DDE1E8" opacity="0.9">
+    <circle cx="1120" cy="160" r="4"/>
+    <circle cx="1240" cy="120" r="3"/>
+    <circle cx="1360" cy="200" r="4"/>
+    <circle cx="1460" cy="150" r="3"/>
+    <circle cx="1180" cy="260" r="3"/>
+    <circle cx="1420" cy="300" r="3"/>
+  </g>
+  <!-- 复式分层线 -->
+  <rect x="0" y="520" width="1600" height="24" fill="#4A453E"/>
+  <!-- 下层空间 -->
+  <rect x="0" y="544" width="1600" height="456" fill="url(#down)"/>
+  <!-- 楼梯剪影 -->
+  <path d="M180 544 L180 720 L300 720 L300 780 L420 780 L420 844 L540 844 L540 1000 L120 1000 L120 544 Z" fill="#8E8269" opacity="0.8"/>
+  <g stroke="#6E6350" stroke-width="6">
+    <line x1="180" y1="620" x2="300" y2="620"/>
+    <line x1="180" y1="690" x2="300" y2="690"/>
+    <line x1="300" y1="740" x2="420" y2="740"/>
+    <line x1="300" y1="810" x2="420" y2="810"/>
+  </g>
+  <!-- 沙发 -->
+  <rect x="900" y="780" width="420" height="120" rx="30" fill="#A08C6E" opacity="0.9"/>
+  <rect x="860" y="730" width="500" height="70" rx="26" fill="#B7A685" opacity="0.9"/>
+  <!-- 地毯 -->
+  <ellipse cx="700" cy="920" rx="360" ry="60" fill="#6E6350" opacity="0.3"/>
+</svg>

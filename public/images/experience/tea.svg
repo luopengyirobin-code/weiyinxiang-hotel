@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="after" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E7DFCE"/>
+      <stop offset="1" stop-color="#CDBEa0"/>
+    </linearGradient>
+    <linearGradient id="mat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8A826F"/>
+      <stop offset="1" stop-color="#6E6757"/>
+    </linearGradient>
+    <radialGradient id="light" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFDF4" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#FFFDF4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#after)"/>
+  <circle cx="800" cy="430" r="560" fill="url(#light)"/>
+  <!-- 桌面与茶席 -->
+  <rect x="0" y="660" width="1600" height="340" fill="url(#mat)"/>
+  <rect x="520" y="540" width="560" height="260" rx="16" fill="#6E6350" opacity="0.85"/>
+  <!-- 茶壶 -->
+  <path d="M760 560 Q 760 500 830 500 Q 900 500 900 560 L 900 600 L 760 600 Z" fill="#5D5F4E"/>
+  <ellipse cx="830" cy="500" rx="52" ry="18" fill="#6E7057"/>
+  <path d="M900 540 Q 950 550 938 596" fill="none" stroke="#5D5F4E" stroke-width="12"/>
+  <!-- 茶杯 -->
+  <path d="M1040 560 L1040 640 L1100 640 L1100 560 Z" fill="#C7BBA4"/>
+  <ellipse cx="1070" cy="560" rx="30" ry="11" fill="#E8DFCC"/>
+  <!-- 点心 -->
+  <ellipse cx="620" cy="660" rx="44" ry="18" fill="#D9B98A" opacity="0.95"/>
+  <ellipse cx="620" cy="648" rx="30" ry="12" fill="#C9A26B" opacity="0.95"/>
+  <!-- 窗影与书 -->
+  <rect x="130" y="0" width="360" height="560" fill="#FFFDF4" opacity="0.16"/>
+  <path d="M1280 760 L1280 620 L1320 620 L1320 760 Z" fill="#A99B80" opacity="0.9"/>
+  <path d="M1320 630 L1400 630 L1400 760 L1320 760 Z" fill="#9C9078" opacity="0.8"/>
+</svg>

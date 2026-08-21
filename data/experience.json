@@ -1,0 +1,86 @@
+{
+  "intro": {
+    "zh": {
+      "eyebrow": "EXPERIENCE · 入住体验",
+      "title": "入住体验",
+      "text": "住进蔚印象，不是住进一家酒店，而是进入一种生活节奏：一顿不赶时间的早餐，一个被光照亮的午后，一段不用安排的黄昏。"
+    },
+    "en": {
+      "eyebrow": "EXPERIENCE",
+      "title": "The Stay",
+      "text": "Staying at Wei Yinxiang is not staying at a hotel; it is entering a rhythm — an unhurried breakfast, a sunlit afternoon, an evening that needs no plans."
+    }
+  },
+  "items": [
+    {
+      "id": "morning-breakfast",
+      "image": "/images/experience/breakfast.svg",
+      "zh": {
+        "eyebrow": "MORNING",
+        "title": "晨光早餐",
+        "text": "从六点到十点半，早餐随到随做。本地时蔬、手工面点与一杯不过夜的好咖啡，在庭院的光里慢慢吃完。"
+      },
+      "en": {
+        "eyebrow": "MORNING",
+        "title": "Morning Breakfast",
+        "text": "From six to half past ten, breakfast is cooked as you arrive. Local vegetables, hand-made pastries and a properly good coffee, finished slowly in the courtyard light."
+      }
+    },
+    {
+      "id": "afternoon-tea",
+      "image": "/images/experience/tea.svg",
+      "zh": {
+        "eyebrow": "AFTERNOON",
+        "title": "午后茶歇",
+        "text": "午后三时，庭院茶席备好。一壶正山小种，几枚时令糕点，书页翻动的声音比交谈更多。"
+      },
+      "en": {
+        "eyebrow": "AFTERNOON",
+        "title": "Afternoon Tea",
+        "text": "At three in the afternoon, the courtyard tea table is set. A pot of Lapsang Souchong, a few seasonal pastries — the turning of pages outnumbers the conversation."
+      }
+    },
+    {
+      "id": "night-sleep",
+      "image": "/images/experience/night.svg",
+      "zh": {
+        "eyebrow": "NIGHT",
+        "title": "静夜好眠",
+        "text": "夜色渐深时，香薰、降噪与一张恰到好处的床垫各自就位。我们不说晚安，只把房间调暗。"
+      },
+      "en": {
+        "eyebrow": "NIGHT",
+        "title": "A Deep Night's Sleep",
+        "text": "As night deepens, the aroma, the hush and a just-right mattress each take their place. We don't say goodnight — we simply dim the room."
+      }
+    },
+    {
+      "id": "guest-care",
+      "image": "/images/experience/care.svg",
+      "zh": {
+        "eyebrow": "CARE",
+        "title": "管家服务",
+        "text": "从入住前的房间准备，到离店时的一杯温茶。服务不站在你面前，而是站在你旁边。"
+      },
+      "en": {
+        "eyebrow": "CARE",
+        "title": "Guest Care",
+        "text": "From the room readied before your arrival to a parting cup of tea. Service does not stand before you; it stands beside you."
+      }
+    },
+    {
+      "id": "common-spaces",
+      "image": "/images/experience/lobby.svg",
+      "zh": {
+        "eyebrow": "SPACES",
+        "title": "公共空间",
+        "text": "大堂书吧、内庭回廊与屋顶花园，向住客全日开放。每一处都足够空旷，容得下一个下午的无所事事。"
+      },
+      "en": {
+        "eyebrow": "SPACES",
+        "title": "Common Spaces",
+        "text": "The lobby reading room, the inner courtyard and the roof garden are open to guests all day. Each is spacious enough for an entire afternoon of doing nothing at all."
+      }
+    }
+  ]
+}

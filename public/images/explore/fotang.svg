@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="townsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C6C6BC"/>
+      <stop offset="1" stop-color="#A6A799"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#townsky)"/>
+  <!-- 老宅马头墙层叠 -->
+  <g fill="#8F8E84" opacity="0.95">
+    <path d="M0 620 L0 400 L120 400 L120 320 L200 320 L200 400 L360 400 L360 500 L520 500 L520 420 L600 420 L600 500 L760 500 L760 620 Z"/>
+    <path d="M420 500 L420 420 L500 420 L500 500 Z"/>
+    <path d="M700 500 L700 440 L780 440 L780 500 Z"/>
+    <path d="M960 620 L960 380 L1080 380 L1080 300 L1160 300 L1160 380 L1320 380 L1320 470 L1480 470 L1480 620 Z"/>
+    <path d="M1160 470 L1160 400 L1240 400 L1240 470 Z"/>
+  </g>
+  <!-- 黛瓦纹理 -->
+  <g stroke="#6E6E66" stroke-width="5" opacity="0.6">
+    <line x1="0" y1="620" x2="1600" y2="620"/>
+    <line x1="0" y1="660" x2="1600" y2="660"/>
+    <line x1="0" y1="700" x2="1600" y2="700"/>
+    <line x1="0" y1="740" x2="1600" y2="740"/>
+    <line x1="0" y1="780" x2="1600" y2="780"/>
+  </g>
+  <rect x="0" y="620" width="1600" height="380" fill="#7E7D75" opacity="0.85"/>
+  <!-- 老墙 -->
+  <rect x="0" y="780" width="1600" height="220" fill="#6E6D66"/>
+  <rect x="0" y="780" width="1600" height="220" fill="#8B8A81" opacity="0.5"/>
+  <!-- 青石板巷 -->
+  <path d="M700 1000 L760 780 L860 780 L980 1000 Z" fill="#C6C2B2" opacity="0.8"/>
+  <!-- 檐下灯笼 -->
+  <g fill="#D9895A" opacity="0.95">
+    <ellipse cx="200" cy="640" rx="18" ry="26"/>
+    <ellipse cx="520" cy="640" rx="18" ry="26"/>
+    <ellipse cx="1160" cy="640" rx="18" ry="26"/>
+  </g>
+  <g stroke="#4A453E" stroke-width="4">
+    <line x1="200" y1="600" x2="200" y2="614"/>
+    <line x1="520" y1="600" x2="520" y2="614"/>
+    <line x1="1160" y1="600" x2="1160" y2="614"/>
+  </g>
+</svg>

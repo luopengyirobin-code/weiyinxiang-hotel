@@ -1,0 +1,70 @@
+{
+  "nav": {
+    "zh": [
+      { "label": "首页", "path": "/", "key": "home" },
+      { "label": "酒店", "path": "/hotel", "key": "hotel" },
+      { "label": "客房空间", "path": "/rooms", "key": "rooms" },
+      { "label": "入住体验", "path": "/experience", "key": "experience" },
+      { "label": "城市探索", "path": "/explore", "key": "explore" },
+      { "label": "联系我们", "path": "/contact", "key": "contact" }
+    ],
+    "en": [
+      { "label": "Home", "path": "/", "key": "home" },
+      { "label": "Hotel", "path": "/hotel", "key": "hotel" },
+      { "label": "Rooms", "path": "/rooms", "key": "rooms" },
+      { "label": "Experience", "path": "/experience", "key": "experience" },
+      { "label": "Explore", "path": "/explore", "key": "explore" },
+      { "label": "Contact", "path": "/contact", "key": "contact" }
+    ]
+  },
+  "ai": {
+    "zh": {
+      "buttonLabel": "探索蔚印象",
+      "panelTitle": "蔚印象 AI 顾问",
+      "badge": "概念演示 CONCEPT",
+      "welcome": "你好，我是蔚印象的 AI 顾问。我可以介绍酒店、推荐房型，或者聊聊义乌怎么玩。",
+      "quick": [
+        { "label": "介绍一下酒店", "key": "intro" },
+        { "label": "推荐房型", "key": "rooms" },
+        { "label": "义乌怎么玩", "key": "explore" },
+        { "label": "有什么特色", "key": "features" }
+      ],
+      "inputPlaceholder": "输入你的问题…",
+      "fallback": "我正在学习更多关于酒店的信息，稍后会有真人管家为你解答。你也可以试试右下角的快捷问题。",
+      "disclaimer": "AI 顾问为概念演示，即将接入智谱 GLM 多模态能力。",
+      "typing": "正在思考"
+    },
+    "en": {
+      "buttonLabel": "Explore Wei Yinxiang",
+      "panelTitle": "Wei Yinxiang AI Concierge",
+      "badge": "CONCEPT DEMO",
+      "welcome": "Hello, I'm the Wei Yinxiang AI concierge. I can introduce the hotel, recommend a room, or chat about Yiwu.",
+      "quick": [
+        { "label": "Introduce the hotel", "key": "intro" },
+        { "label": "Recommend a room", "key": "rooms" },
+        { "label": "What to do in Yiwu", "key": "explore" },
+        { "label": "What makes it special", "key": "features" }
+      ],
+      "inputPlaceholder": "Type your question…",
+      "fallback": "I'm still learning more about the hotel — a human concierge will answer shortly. Or try one of the quick questions.",
+      "disclaimer": "This AI concierge is a concept demo, soon connected to a multimodal large model.",
+      "typing": "Thinking"
+    }
+  },
+  "footer": {
+    "zh": {
+      "tagline": "城市中的隐世空间",
+      "note": "AI 原生酒店 · 数字化升级案例官网",
+      "rights": "© 2026 义乌市蔚印象设计师酒店 · 保留所有权利",
+      "linksTitle": "探索",
+      "contactTitle": "联系我们"
+    },
+    "en": {
+      "tagline": "A hidden sanctuary within the city",
+      "note": "AI-native hotel · digital transformation showcase",
+      "rights": "© 2026 Wei Yinxiang Designer Hotel, Yiwu · All rights reserved",
+      "linksTitle": "Explore",
+      "contactTitle": "Contact"
+    }
+  }
+}

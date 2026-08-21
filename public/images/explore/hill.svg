@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="hsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D8E2D2"/>
+      <stop offset="1" stop-color="#B9C4A6"/>
+    </linearGradient>
+    <linearGradient id="hfar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A9B494"/>
+      <stop offset="1" stop-color="#8B987A"/>
+    </linearGradient>
+    <linearGradient id="hnear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7C7D66"/>
+      <stop offset="1" stop-color="#5D5F4E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#hsky)"/>
+  <!-- 朝阳 -->
+  <circle cx="1120" cy="360" r="74" fill="#F0D9A6" opacity="0.85"/>
+  <!-- 层叠山峦 -->
+  <path d="M0 620 Q 400 360 820 580 T 1600 540 L 1600 1000 L 0 1000 Z" fill="url(#hfar)" opacity="0.9"/>
+  <path d="M0 760 Q 500 520 1000 700 T 1600 660 L 1600 1000 L 0 1000 Z" fill="url(#hnear)" opacity="0.9"/>
+  <!-- 山径 -->
+  <path d="M700 1000 Q 760 840 900 760 Q 980 700 1040 660" fill="none" stroke="#E7E0D0" stroke-width="14" stroke-linecap="round" opacity="0.7"/>
+  <!-- 亭子剪影 -->
+  <g fill="#4A453E" opacity="0.85">
+    <rect x="940" y="640" width="14" height="80"/>
+    <rect x="1110" y="640" width="14" height="80"/>
+    <rect x="920" y="640" width="230" height="12"/>
+    <path d="M920 640 L1035 570 L1150 640 Z"/>
+  </g>
+  <!-- 前景草坡 -->
+  <path d="M0 900 Q 400 820 800 880 T 1600 860 L 1600 1000 L 0 1000 Z" fill="#6E7057"/>
+</svg>

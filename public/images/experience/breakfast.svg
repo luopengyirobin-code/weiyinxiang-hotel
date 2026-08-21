@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="morning" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6EEDD"/>
+      <stop offset="1" stop-color="#DCCEB2"/>
+    </linearGradient>
+    <linearGradient id="table" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B39F7D"/>
+      <stop offset="1" stop-color="#8E7C5F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#morning)"/>
+  <!-- 桌布 -->
+  <rect x="0" y="620" width="1600" height="380" fill="url(#table)"/>
+  <rect x="0" y="620" width="1600" height="24" fill="#7D6D52" opacity="0.7"/>
+  <!-- 盘子 -->
+  <ellipse cx="640" cy="700" rx="210" ry="66" fill="#EFE7D6" opacity="0.98"/>
+  <ellipse cx="640" cy="700" rx="150" ry="46" fill="#D9CFB8"/>
+  <ellipse cx="640" cy="700" rx="120" ry="34" fill="#E7A95B" opacity="0.95"/>
+  <ellipse cx="640" cy="700" rx="90" ry="24" fill="#C98F4B" opacity="0.95"/>
+  <!-- 杯子 -->
+  <path d="M960 660 L960 760 L1040 760 L1040 660 Z" fill="#C7BBA4"/>
+  <ellipse cx="1000" cy="660" rx="40" ry="14" fill="#DCD2BC"/>
+  <path d="M1040 676 Q 1076 690 1040 712" fill="none" stroke="#C7BBA4" stroke-width="10"/>
+  <!-- 蒸汽 -->
+  <path d="M985 620 Q 975 590 990 566" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+  <path d="M1015 622 Q 1028 592 1012 566" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+  <!-- 餐巾与面包 -->
+  <rect x="440" y="560" width="150" height="80" rx="8" fill="#EFE7D6" opacity="0.95"/>
+  <path d="M560 640 Q 640 580 720 640 Q 660 660 560 640 Z" fill="#C98F4B" opacity="0.9"/>
+  <!-- 窗外庭院光 -->
+  <path d="M0 0 L420 0 L260 620 L0 620 Z" fill="#FFFDF4" opacity="0.22"/>
+</svg>

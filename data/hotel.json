@@ -1,0 +1,150 @@
+{
+  "brand": {
+    "zh": {
+      "name": "蔚印象",
+      "nameLatin": "WEI YIN XIANG",
+      "typeLabel": "设计师酒店",
+      "cityLabel": "义乌 · 城市微度假",
+      "tagline": "城市中的隐世空间",
+      "slogan": "在繁忙的城市之间，寻找一处安静的栖息。"
+    },
+    "en": {
+      "name": "蔚印象",
+      "nameLatin": "WEI YIN XIANG",
+      "typeLabel": "Designer Hotel",
+      "cityLabel": "YIWU · CITY MICRO-ESCAPE",
+      "tagline": "A hidden sanctuary within the city",
+      "slogan": "Between the rush of the city, find a quiet place to rest."
+    }
+  },
+  "manifesto": {
+    "zh": {
+      "eyebrow": "ESCAPE CITY · 城市逃离",
+      "title": "在城市的喧哗之间，\n留一处呼吸的缝隙。",
+      "body": "蔚印象诞生于一个朴素的想法——真正的高级，是不打扰。它不藏于山海，而在城市之中；不出售奢华，只提供安静。以设计、自然与慢生活为语言，让每一次停留，都成为一次回归。"
+    },
+    "en": {
+      "eyebrow": "ESCAPE CITY",
+      "title": "Between the noise of the city, \nleave a space to breathe.",
+      "body": "Wei Yinxiang began with a simple idea — true luxury does not intrude. It is not hidden in the mountains, but within the city; it does not sell extravagance, only quiet. Through design, nature and slow living, every stay becomes a return to oneself."
+    }
+  },
+  "story": {
+    "zh": {
+      "eyebrow": "THE HOTEL · 酒店",
+      "title": "关于蔚印象",
+      "lead": "一座安放在义乌城市肌理中的设计师酒店。",
+      "paragraphs": [
+        "义乌是世界小商品之都，每天都在发生密集而高速的交换。蔚印象选择在城市的中心，建一处与之相对的、慢下来的空间。这里没有喧嚣的排场，只有光线、木质、石材与植物构成的安静秩序。",
+        "我们相信，城市微度假的意义不在于逃离多远，而在于把自己安放得有多好。一间客房、一顿早餐、一段黄昏的散步，都值得被认真对待。",
+        "蔚印象由一群酒店人、建筑师与生活方式编辑共同构想，作为「AI 时代酒店数字化升级」的完整案例而建造——从内容、交互到未来的智能服务，都从住客的真实感受出发。"
+      ]
+    },
+    "en": {
+      "eyebrow": "THE HOTEL",
+      "title": "About Wei Yinxiang",
+      "lead": "A designer hotel set within the fabric of Yiwu city.",
+      "paragraphs": [
+        "Yiwu, the world's capital of small commodities, is a city of dense, high-speed exchange. Wei Yinxiang chooses to stand at its center — a counterweight, a place that slows down. No loud display, only a quiet order composed of light, timber, stone and plants.",
+        "We believe a city micro-escape is not about how far you travel, but how well you are kept. A room, a breakfast, a stroll at dusk — each deserves to be taken seriously.",
+        "Wei Yinxiang was conceived by hoteliers, architects and lifestyle editors as a complete case study of 'digital transformation of a hotel in the AI era' — content, interaction and future intelligent services alike begin with how a guest truly feels."
+      ]
+    }
+  },
+  "philosophy": {
+    "zh": {
+      "eyebrow": "PHILOSOPHY · 理念",
+      "title": "我们相信什么",
+      "items": [
+        {
+          "num": "01",
+          "title": "设计为静",
+          "text": "不堆砌，不炫耀。以光、木质与石材构筑克制而温润的空间语言，让环境退后，让身心上前。"
+        },
+        {
+          "num": "02",
+          "title": "自然为邻",
+          "text": "让植物、空气与天光进入室内。一扇窗、一株绿、一段影，身体与自然重新连接。"
+        },
+        {
+          "num": "03",
+          "title": "慢生活为序",
+          "text": "不赶时间地吃一顿早餐，不被打扰地睡一个好觉。慢，是这里唯一被允许的节奏。"
+        }
+      ]
+    },
+    "en": {
+      "eyebrow": "PHILOSOPHY",
+      "title": "What we believe",
+      "items": [
+        {
+          "num": "01",
+          "title": "Design as quiet",
+          "text": "No excess, no showing off. Light, timber and stone compose a restrained and warm spatial language — the environment steps back, the self steps forward."
+        },
+        {
+          "num": "02",
+          "title": "Nature as neighbour",
+          "text": "Plants, air and daylight enter the room. A window, a leaf, a passing shadow — body and nature reconnect."
+        },
+        {
+          "num": "03",
+          "title": "Slowness as rhythm",
+          "text": "An unhurried breakfast, an undisturbed night. Slowness is the only tempo allowed here."
+        }
+      ]
+    }
+  },
+  "service": {
+    "zh": {
+      "eyebrow": "SERVICE · 服务",
+      "title": "安静而有温度的服务",
+      "text": "我们相信最好的服务是恰好的在场：你需要时，它就在；你独处时，它退开。",
+      "points": [
+        "24 小时管家：入住前远程开启空调与灯光",
+        "晨间叫醒：以城市日出时间代替机械闹钟",
+        "离店相送：一杯温茶，一段送别"
+      ]
+    },
+    "en": {
+      "eyebrow": "SERVICE",
+      "title": "Quiet, warm service",
+      "text": "We believe the best service is an apt presence: here when you need it, withdrawn when you are at rest.",
+      "points": [
+        "24-hour guest care: climate and light readied before you arrive",
+        "A gentle wake-up: tuned to sunrise rather than a mechanical alarm",
+        "A parting cup of tea when you leave"
+      ]
+    }
+  },
+  "contact": {
+    "zh": {
+      "address": "浙江省金华市义乌市 稠州中路 128 号",
+      "phone": "+86 579 8520 0000",
+      "email": "stay@weiyinxiang.cn",
+      "checkIn": "入住时间 14:00",
+      "checkOut": "退房时间 12:00"
+    },
+    "en": {
+      "address": "No.128 Chouzhou Middle Rd, Yiwu, Jinhua, Zhejiang, China",
+      "phone": "+86 579 8520 0000",
+      "email": "stay@weiyinxiang.cn",
+      "checkIn": "Check-in 14:00",
+      "checkOut": "Check-out 12:00"
+    }
+  },
+  "meta": {
+    "zh": {
+      "title": "义乌蔚印象设计师酒店 | 城市微度假 · 隐世空间",
+      "description": "蔚印象设计师酒店，安放在义乌城市之中的隐世空间。以设计、自然与慢生活为核心，提供安静而有呼吸感的城市微度假体验。"
+    },
+    "en": {
+      "title": "Wei Yinxiang Designer Hotel, Yiwu | City Micro-Escape",
+      "description": "Wei Yinxiang Designer Hotel is a hidden sanctuary within the city of Yiwu. A calm, breathable micro-escape built on design, nature and slow living."
+    }
+  },
+  "pageTitles": {
+    "zh": { "home": "首页", "hotel": "酒店", "rooms": "客房空间", "experience": "入住体验", "explore": "城市探索", "contact": "联系我们" },
+    "en": { "home": "Home", "hotel": "Hotel", "rooms": "Rooms", "experience": "Experience", "explore": "Explore Yiwu", "contact": "Contact" }
+  }
+}
